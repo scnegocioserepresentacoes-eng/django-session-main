@@ -1,0 +1,10 @@
+<h1>Carrinho</h1>
+{% if cart %}
+<ul>
+  {% for pid, qty in cart.items %}
+    <li>Produto {{ pid }} — Quantidade: {{ qty }}</li>
+  {% endfor %}
+</ul>
+{% else %}
+<p>Carrinho vazio.</p>
+{% endif %}
